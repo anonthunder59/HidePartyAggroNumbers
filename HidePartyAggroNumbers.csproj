@@ -1,0 +1,15 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Authors>anonthunder59</Authors>
+    <Company></Company>
+    <Version>1.0.0.0</Version>
+    <Description>Hides the aggro priority numbers (A, 2, 3, ...) on the FFXIV party list.</Description>
+    <PackageProjectUrl>https://github.com/anonthunder59/HidePartyAggroNumbers</PackageProjectUrl>
+    <AssemblyName>HidePartyAggroNumbers</AssemblyName>
+    <RootNamespace>HidePartyAggroNumbers</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,21 @@
+{
+  "Author": "anonthunder59",
+  "Name": "Hide Party Aggro Numbers",
+  "InternalName": "HidePartyAggroNumbers",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Hides the aggro priority numbers (A, 2, 3, ...) on the party list.",
+  "Punchline": "Hides party list aggro priority numbers.",
+  "RepoUrl": "https://github.com/anonthunder59/HidePartyAggroNumbers",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "party",
+    "ui",
+    "aggro",
+    "enmity"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0
+}
